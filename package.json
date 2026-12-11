@@ -1,0 +1,29 @@
+{
+  "name": "stripe-webhook-demo",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "tsx watch --env-file=.env src/server.ts",
+    "start": "tsx --env-file=.env src/server.ts",
+    "db:up": "docker compose up -d",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "license": "MIT",
+  "description": "Stripe webhook handler that never processes a payment twice or misses one",
+  "dependencies": {
+    "express": "^5.3.0",
+    "pg": "^8.23.1",
+    "stripe": "^23.3.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "@types/supertest": "^7.2.1",
+    "supertest": "^7.3.2",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "type": "module"
+}
